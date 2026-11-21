@@ -116,6 +116,52 @@ h1 {
     text-align: center;
 }
 
+/** hero **/
+.hero {
+    display: grid;
+    position: relative;
+}
+
+.hero img {
+    grid-column: 1;
+    grid-row: 1;
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+}
+
+.hero small {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    color: #E9EDE9;
+}
+
+a {
+    color: #C49A62;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/** events **/
+/** weather **/
+/** company spotlights **/
+
+.hero-content {
+    color: #E9EDE9;
+    padding: 1rem;
+    grid-column: 1;
+    grid-row: 1;
+    place-self: center;
+    text-align: center;
+    background-color: #173D32;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
 /** grid **/
 .grid {
     display: grid;
@@ -159,9 +205,11 @@ h1 {
     white-space: pre-line;
     background-color: #263b39;
     color: #fff;
-    & > * {
+
+    &>* {
         margin: 0 1rem;
     }
+
     &:nth-child(even) {
         background-color: #315B4B;
     }
