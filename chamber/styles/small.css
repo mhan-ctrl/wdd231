@@ -303,7 +303,7 @@ dialog {
     border-radius: 10px;
     background-color: #E9EDE9;
 }
-#closeModal {
+.close-modal {
     position: absolute;
     right: 10px;
     top: 10px;
