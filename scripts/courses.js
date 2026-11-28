@@ -81,6 +81,8 @@ const courses = [
 
 const list = document.querySelector("#course-list");
 const creditDisplay = document.querySelector("#credits");
+const courseDetails = document.querySelector("#course-details")
+
 function displayCourses(courselist) {
     list.innerHTML = ""
     courselist.forEach(course => {
@@ -93,6 +95,9 @@ function displayCourses(courselist) {
         }
         li.textContent = `${course.subject} ${course.number} ${course.completed ? "✔" : "X"}`;
         list.appendChild(li);
+        li.addEventListener('click', () => {
+            displayCourseDetails(course);
+        });
     });
     creditDisplay.innerHTML = ""
     const total = courselist.reduce((accumulator, course) => { return accumulator + course.credits; }, 0);
@@ -109,3 +114,26 @@ function filterCourses(subject) {
 document.querySelector("#all-courses").addEventListener("click", () => { filterCourses("all"); });
 document.querySelector("#wdd-courses").addEventListener("click", () => { filterCourses("WDD"); });
 document.querySelector("#cse-courses").addEventListener("click", () => { filterCourses("CSE"); });
+
+function displayCourseDetails(course) {
+    courseDetails.innerHTML = `
+    <button id="closeModal" aria-label="Close">✖</button>
+    <h2>${course.subject} ${course.number}</h2>
+    <h3>${course.title}</h3>
+    <p><strong>Credits</strong>: ${course.credits}</p>
+    <p><strong>Certificate</strong>: ${course.certificate}</p>
+    <p>${course.description}</p>
+    <p><strong>Technologies</strong>: ${course.technology.join(', ')}</p>
+    `;
+    courseDetails.showModal();
+
+    courseDetails.querySelector('#closeModal').addEventListener('click', () => {
+        courseDetails.close();
+    });
+}
+
+courseDetails.addEventListener('click', (event) => {
+    if (event.target === courseDetails) {
+        courseDetails.close();
+    }
+});

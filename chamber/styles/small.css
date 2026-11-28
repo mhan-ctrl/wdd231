@@ -219,6 +219,133 @@ a:hover {
     display: none;
 }
 
+/* Form */
+label {
+    font-size: 1rem;
+    color: #263b39;
+    margin: 5px 0px;
+}
+input, textarea{
+    display: block;
+    font-size: 1.2rem;
+    border-radius: 5px;
+}
+
+input:required {
+    border-left: 5px solid #315B4B;
+}
+
+.sign-up {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 10px;   
+}
+.membership-radio label {
+    display: flex;
+    padding: 8px;
+    gap: 8px;
+}
+
+fieldset {
+    max-width: fit-content;
+}
+button[type="submit"] {
+    border: none;
+    text-align: center;
+    background-color: #263b39;
+    color: #C49A62;
+    border-radius: 5px;
+    font-size: 1.5rem;
+}
+button[type="submit"]:hover {
+    background-color: #315B4B;
+}
+
+/* Membership Modals */
+div.membership-levels h2 {
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+article.cards {
+    background-color: #315B4B;
+    color: #E9EDE9;
+    text-align: center;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 10px;
+    animation: fadeInUp 0.6s ease-out forwards;
+    animation: subtleFloat 4s ease-in-out infinite;
+}
+article.cards:nth-child(1) {
+    animation-delay: 0.1s;
+}
+article.cards:nth-child(2) {
+    animation-delay: 0.3s;
+}
+article.cards:nth-child(3) {
+    animation-delay: 0.7s;
+}
+article.cards:nth-child(4) {
+    animation-delay: 1.5s;
+}
+
+article.cards button {
+    border: 2px solid rgba(0, 0, 0, 0.1);
+    background-color: #263b39;
+    color: #C49A62;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+dialog {
+    border: 5px solid #263b39;
+    border-radius: 10px;
+    background-color: #E9EDE9;
+}
+#closeModal {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    padding: 5px;
+    background-color: #173D32;
+    color: #C49A62;
+    font-size: 1.2rem;
+    border-radius: 10px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+@keyframes subtleFloat {
+    0%, 100% {
+        transform: translateY(0);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+    50% {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+}
+
+/* Thank you */
+div.results {
+    padding: 20px;
+}
+div.results p{
+    text-align: center;
+    margin: 0px;
+    padding: 5px;
+}
+
 /* Footer */
 footer {
     display: grid;

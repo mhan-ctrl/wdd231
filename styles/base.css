@@ -179,6 +179,46 @@ section li {
     background-color: #263b39;
 }
 
+/** Dialog **/
+#course-details {
+    border: 3px solid #263b39;
+    background-color:#E9EDE9;
+    border-radius: 10px;
+    width: 50%;
+    height: fit-content;
+    padding: 0px;
+}
+
+#course-details::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+#course-details h2, h3 {
+    text-align: center;
+    background-color: #173D32;
+    color: #E9EDE9;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+#course-details p {
+    padding: 5px;
+    margin: 5px;
+    border-bottom: 1px dotted rgba(0, 0, 0, 0.5);
+}
+
+#course-details button {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    padding: 5px;
+    background-color: #173D32;
+    color: #C49A62;
+    font-size: 1.2rem;
+    border-radius: 10px;
+}
+
 /* Footer */
 footer {
     background-color: #173D32;
