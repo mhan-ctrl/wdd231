@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    color: #b7e3ff;
+}
+
+/*** Color Palette ***/
+:root {
+    --deep-space: #0B0A14;
+    --nebula: #1A152B;
+    --cosmic-violet: #3A2A5E;
+    /**/
+    --starlight-blue: #4A5A8F;
+    --supernova-mist: #A6A9D9;
+    --star-glow: #E6E8FF;
+    /**/
+    --blue-star: #8EC5FF;
+    --ice-star: #B7E3FF;
+    --white-star: #F5F7FF;
+    --amber-star: #FFD6A8;
+    --red-star: #FFB0B8;
+    --violet-star: #D3B6FF;
+}
+
+/*** Fonts ***/
+
+/* .audiowide-regular {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+} */
+
+body {
+    background: linear-gradient(to right, #0b0a14, #1a152b);
+}
+
+/* Header */
+header {
+    background-color: var(--cosmic-violet);
+    border: 2px solid rgba(0, 0, 0, 0.5);
+    text-align: left;
+    display: grid;
+    grid-template-columns: 24px auto 44px;
+    padding: 5px 0 5px 10px;
+    column-gap: 8px;
+    align-items: end;
+}
+
+header span {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    padding: 0px 8px;
+}
+
+header img {
+    display: block;
+    padding: 0px 8px;
+}
+
+/* Main */
+div {
+    padding: 0px 8px;
+}
+
+h1 {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+}
+
+/* Footer */
