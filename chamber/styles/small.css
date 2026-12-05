@@ -346,6 +346,13 @@ div.results p{
     padding: 5px;
 }
 
+/* Discover */
+.interest-card {
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    background-color: #263b39;
+    color: #E9EDE9;
+}
+
 /* Footer */
 footer {
     display: grid;
