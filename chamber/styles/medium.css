@@ -1,3 +1,5 @@
 @media (min-width: 641px) and (max-width: 1024px) {
-    
+    .grid {
+        grid-template-columns: repeat(1fr 1fr);
+    }
 }

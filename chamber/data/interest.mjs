@@ -43,14 +43,14 @@ export const interests = [
     },
     {
         name: "Amusing Park",
-        address: "Just off I-15ish",
+        address: "Just off Interstate 15ish",
         description: "Not quite an amusement park, but still fairly amusing. See some gardens and other cool stuff.",
         image: "images/thanksgivingPoint.webp",
         link: "https://www.visitutah.com/places-to-go/cities-and-towns/provo-utah-valley/things-to-do-in-provo"
     },
     {
         name: "Spoopy Cave",
-        address: "Just off I-15ish",
+        address: "Just off Interstate 15ish",
         description: "A cave in a really cool mountain. Kinda spooky.",
         image: "images/timpanogosCave.webp",
         link: "https://www.visitutah.com/places-to-go/cities-and-towns/provo-utah-valley/things-to-do-in-provo"

@@ -353,6 +353,10 @@ div.results p{
     color: #E9EDE9;
 }
 
+.time-since {
+    text-align: center;
+}
+
 /* Footer */
 footer {
     display: grid;

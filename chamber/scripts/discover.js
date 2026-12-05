@@ -21,3 +21,19 @@ interests.forEach((interest) => {
 
     container.appendChild(card);
 });
+
+const lastVisit = localStorage.getItem("lastVisit");
+const currentVisit = new Date();
+const message = document.querySelector("#time-since");
+
+if (lastVisit === null) {
+    message.textContent = ("Welcome new visitor!");
+} else {
+    const previousDate = new Date(lastVisit);
+    const difference = currentVisit - previousDate;
+    const daysSince = Math.floor(difference / (1000 * 60 * 60 * 24));
+
+    message.textContent = (`Welcome back! It has been ${daysSince} days since your last visit.`);
+}
+
+localStorage.setItem("lastVisit", currentVisit.toISOString());
