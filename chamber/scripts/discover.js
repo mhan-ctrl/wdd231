@@ -9,7 +9,7 @@ interests.forEach((interest) => {
     <h2>${interest.name}</h2>
     <p>Location: ${interest.address}</p>
     <p>Description: ${interest.description}</p>
-    <img src="${interest.image}" alt="${interest.name}">
+    <img src="${interest.image}" alt="${interest.name}" class="interest-image">
     <button id="learn-more">Learn More</button>
     `;
 
@@ -27,13 +27,19 @@ const currentVisit = new Date();
 const message = document.querySelector("#time-since");
 
 if (lastVisit === null) {
-    message.textContent = ("Welcome new visitor!");
+    message.textContent = ("Welcome! Let us know if you have any questions.");
 } else {
     const previousDate = new Date(lastVisit);
     const difference = currentVisit - previousDate;
     const daysSince = Math.floor(difference / (1000 * 60 * 60 * 24));
 
-    message.textContent = (`Welcome back! It has been ${daysSince} days since your last visit.`);
+    if (daysSince < 1) {
+        message.textContent = (`Back so soon! Awesome!`);
+    } else if (daysSince === 1) {
+        message.textContent = (`You last visited ${daysSince} day ago.`);
+    } else {
+        message.textContent = (`You last visited ${daysSince} days ago.`);
+    };
 }
 
 localStorage.setItem("lastVisit", currentVisit.toISOString());
