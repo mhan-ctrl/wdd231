@@ -116,11 +116,11 @@ header img {
 }
 
 .navigation li {
-    background-color: var(--starlight-blue);
+    background-color: var(--cosmic-violet);
 }
 
 .navigation li.current {
-    background-color: var(--nebula);
+    background-color: var(--deep-space);
 }
 
 .navigation a:hover {
@@ -173,6 +173,7 @@ header img {
     border-radius: 10px;
     border: 2px solid var(--red-star)
 }
+
 .star-zero a:hover {
     background-color: #2a1f46
 }
@@ -202,6 +203,7 @@ h1 {
 form {
     margin: 5px;
 }
+
 .survey-section {
     font-size: 1.5rem;
 }
@@ -229,7 +231,8 @@ form {
 }
 
 .rating-options {
-    display: grid;;
+    display: grid;
+    ;
     grid-template-columns: repeat(5, 1fr);
     gap: 0.4rem;
     margin: 1rem 0;
@@ -265,9 +268,26 @@ form button:hover {
     background-color: var(--nebula);
     color: var(--amber-star);
 }
+
 input {
     background-color: var(--white-star);
     color: var(--deep-space);
+}
+
+input:required:invalid {
+    border-left: 5px solid var(--red-star);
+}
+
+input:required:valid {
+    border-left: 5px solid var(--blue-star);
+}
+
+input:optional {
+    border-left: 5px solid var(--blue-star);
+}
+
+.results {
+    text-align: center;
 }
 
 /* Footer */
