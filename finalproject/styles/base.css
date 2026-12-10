@@ -290,6 +290,93 @@ input:optional {
     text-align: center;
 }
 
+/* Info Cards */
+.cards {
+    display: flex;
+    flex-direction: column;
+}
+
+.ai-cards {
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid rgba(0, 0, 0, -0.5);
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+}
+
+.ai-cards:nth-child(5n+1) {
+    background-color: var(--white-star);
+}
+
+.ai-cards:nth-child(5n+2) {
+    background-color: var(--violet-star);
+}
+
+.ai-cards:nth-child(5n+3) {
+    background-color: var(--red-star);
+}
+
+.ai-cards:nth-child(5n+4) {
+    background-color: var(--ice-star);
+}
+
+.ai-cards:nth-child(5n+5) {
+    background-color: var(--amber-star);
+}
+
+.ai-cards span, .ai-cards p {
+    color: var(--deep-space);
+}
+
+.ai-cards strong {
+    color: var(--deep-space);
+}
+
+.ai-cards h2 {
+    background-color: var(--deep-space);
+    color: var(--star-glow);
+    margin: 5px 5px 20px 5px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.ai-cards:hover {
+    animation: glow 2s ease-in-out infinite;
+}
+
+dialog {
+    border-radius: 10px;
+    border: 2px solid rgba(0, 0, 0, -0.2);
+    background-color: var(--star-glow);
+    animation: glow 2s ease-in-out infinite;
+}
+
+dialog h2, dialog p {
+    color: var(--deep-space);
+    text-align: center;
+}
+
+dialog button {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    color: var(--deep-space);
+    background-color: var(--blue-star);
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+    }
+
+    50% {
+        box-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+    }
+}
+
 /* Footer */
 footer {
     background-color: var(--nebula);

@@ -59,14 +59,14 @@
         {
             "name": "DeepSeek",
             "founding": 2023,
-            "headquarters": "Hangzhou, Zhejiang, China",
+            "headquarters": "Zhejiang, China",
             "model": "DeepSeek",
             "description": "An open-weight LLM that became famous for competing with larger models using less parameters."
         },
         {
             "name": "Moonshot AI",
             "founding": 2023,
-            "headquarters": "Haidan District, Beijing, China",
+            "headquarters": "Beijing, China",
             "model": "Kimi",
             "description": "Accused of being a distilled claude model, Kimi open-weight models have been used for other model's training."
         },
@@ -80,7 +80,7 @@
         {
             "name": "Alibaba",
             "founding": 1999,
-            "headquarters": "Hangzhou, Zhejiang, China",
+            "headquarters": "Zhejiang, China",
             "model": "Qwen",
             "description": "First iterations of Qwen, based on Meta's Llama, released in 2023 as another open-weight model."
         },
