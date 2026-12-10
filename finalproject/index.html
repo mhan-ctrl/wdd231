@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Poisoning</title>
+    <meta name="description" content="A website for organizing and displaying information about Data Poisoning (A student project).">
+    <meta name="author" content="Merrill Hansen">
+    <meta property="og:title" content="Data Poisoning">
+    <meta property="og:description" content="A website for organizing and displaying information about Data Poisoning (A student project).">
+    <meta property="og:image" content="https://mhan-ctrl.github.io/wdd231/finalproject/images/skull.svg">
+    <meta property="og:url" content="https://mhan-ctrl.github.io/wdd231/finalproject/index.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="icon" href="favicon.ico">
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/footer.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="title">
+            <img src="images/skull.svg" alt="Site Logo" height="40" width="40">
+            <span>Data Poisoning</span>
+        </div>
+        <div class="nav-menu">
+            <button id="ham-btn" class="hamburger" aria-label="hamburger menu"></button>
+            <nav id="nav-bar" class="navigation">
+                <ul>
+                    <li class="current"><a href="https://mhan-ctrl.github.io/wdd231/finalproject/index.html">Home</a></li>
+                    <li><a href="https://mhan-ctrl.github.io/wdd231/finalproject/info.html">Info</a></li>
+                    <li><a href="https://mhan-ctrl.github.io/wdd231/finalproject/survey.html">Survey</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="images/nightSky.webp" alt="A starry night sky." width="1920" height="1280" loading="lazy">
+            <div class="content star-zero">
+                <h1>Take our Survey!</h1>
+                <p>Let us know your thoughts on AI</p>
+                <a href="https://mhan-ctrl.github.io/wdd231/finalproject/survey.html" class="action-button">
+                    Survey
+                </a>
+            </div>
+            <div class="content star-one">
+                <h2>What is this page?</h2>
+                <p>This page is an attempt to put into one location a number of resources and information in regards to the practice of data poisoning.</p>
+            </div>
+            <div class="content star-two">
+                <h2>Who am I?</h2>
+                <p>My name is Q. I'm a student of BYU Pathway and this website is an initial creation towards a final project.</p>
+            </div>
+            <small class="image-credit">
+                Photo by Okiine on <a href="https://www.pexels.com/photo/photo-of-the-night-sky-18374878/">pexels</a>
+            </small>
+        </section>
+    </main>
+
+    <footer>
+        <div class="social">
+            <a href="https://www.facebook.com" target="_blank"><img src="images/facebook.svg" alt="facebook" width="16" height="16"></a>
+            <a href="https://github.com/mhan-ctrl" target="_blank"><img src="images/github.svg" alt="github" width="16" height="16"></a>
+            <a href="https://www.linkedin.com/feed/" target="_blank"><img src="images/linkedin.svg" alt="linkedin" width="16" height="16"></a>
+            <a href="https://www.reddit.com" target="_blank"><img src="images/reddit.svg" alt="reddit" width="16" height="16"></a>
+        </div>
+        <p>©<span id="currentyear"></span> | Merrill Hansen | Utah</p>
+        <p id="lastmodified"></p>
+    </footer>
+</body>
+
+</html>

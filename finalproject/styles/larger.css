@@ -1,6 +1,55 @@
+/*** Color Palette ***/
+:root {
+    --deep-space: #0B0A14;
+    --nebula: #1A152B;
+    --cosmic-violet: #3A2A5E;
+    /**/
+    --starlight-blue: #4A5A8F;
+    --supernova-mist: #A6A9D9;
+    --star-glow: #E6E8FF;
+    /**/
+    --blue-star: #8EC5FF;
+    --ice-star: #B7E3FF;
+    --white-star: #F5F7FF;
+    --amber-star: #FFD6A8;
+    --red-star: #FFB0B8;
+    --violet-star: #D3B6FF;
+}
+
 @media only screen and (min-width: 38rem) {
-    header, main, nav, footer {
-        max-width: 900px;
+    main, nav {
         margin: 0 auto;
+    }
+
+    header {
+        grid-template-columns: 24px auto;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        border-bottom: solid 1px rgba(0, 0, 0, 0.2);
+    }
+
+    .navigation ul {
+        display: flex;
+        align-items: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+    }
+    .star-zero {
+    grid-column: 1/3;
+    transform: translateY(-10px);
+    }
+    .star-one {
+        transform: translateY(-30px);
+    }
+    .star-two {
+        transform: translateY(50px);
     }
 }
