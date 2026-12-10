@@ -1,20 +1,5 @@
-const url = 'https://mhan-ctrl.github.io/wdd231/finalproject/data/ai.json';
 const cards = document.querySelector("#cards");
-
-async function getAiData() {
-    try {
-        const response = await fetch(url);
-        if (!response.ok) {
-            throw new Error(`Request failed with status ${response.status}`);
-        }
-        const data = await response.json();
-        displayAiData(data.companies)
-    } catch (error) {
-        console.error(error);
-    }
-}
-
-getAiData();
+import { companies } from "../data/ai.mjs";
 
 const displayAiData = (companies) => {
     companies.forEach(company => {
@@ -78,3 +63,5 @@ const displayAiData = (companies) => {
         document.body.appendChild(modal);
     });
 }
+
+displayAiData(companies)
