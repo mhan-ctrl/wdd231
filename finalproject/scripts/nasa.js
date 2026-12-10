@@ -21,7 +21,7 @@ async function getAPOD() {
 }
 
 function displayAPOD(data) {
-    image.src = data.hdurl;
+    image.src = data.url;
     image.alt = data.title;
 }
 
