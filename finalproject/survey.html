@@ -24,8 +24,10 @@
 
 <body>
     <header>
-        <img src="images/skull.svg" alt="Site Logo" height="40" width="40">
-        <span>Data Poisoning</span>
+        <div class="title">
+            <img src="images/skull.svg" alt="Site Logo" height="40" width="40">
+            <span>Data Poisoning</span>
+        </div>
         <div class="nav-menu">
             <button id="ham-btn" class="hamburger" aria-label="hamburger menu"></button>
             <nav id="nav-bar" class="navigation">
@@ -38,7 +40,53 @@
         </div>
     </header>
     <main>
-        
+        <h1>Survey Says...</h1>
+        <section class="hero">
+            <img src="images/nightSky.webp" alt="A starry night sky." width="1600" height="1067" loading="lazy">
+            <form method="GET" action="thankyou.html" class="survey">
+                <section class="survey-contact">
+                    <span class="survey-section">"Contact" Info</span>
+                    <label>Name <input type="text" name="name" required autocomplete="given-name" title="Your Name"></label>
+                    <label>Email <input type="text" name="email" autocomplete="email" placeholder="notyouremail@email.com" title="Random Email"></label>
+                    <label>Phone Number <input type="tel" name="phone" autocomplete="tel" placeholder="555-555-5555"
+                            title="A Random Phone Number with Dashes"></label>
+                </section>
+                <section class="survey-feeling">
+                    <span class="survey-section">On a scale from 1-5</span>
+                    <fieldset>
+                        <legend>How do you feel about AI in Code?</legend>
+                        <div class="rating-options">
+                            <label><input type="radio" id="code-1" name="code" value="1" required>1</label>
+                            <label><input type="radio" id="code-2" name="code" value="2">2</label>
+                            <label><input type="radio" id="code-3" name="code" value="3">3</label>
+                            <label><input type="radio" id="code-4" name="code" value="4">4</label>
+                            <label><input type="radio" id="code-5" name="code" value="5">5</label>
+                        </div>
+                        <div class="rating-labels">
+                            <span>It's Bad</span>
+                            <span>It's Good</span>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>How do you feel about AI in the Arts?</legend>
+                        <div class="rating-options">
+                            <label><input type="radio" id="art-1" name="art" value="1" required>1</label>
+                            <label><input type="radio" id="art-2" name="art" value="2">2</label>
+                            <label><input type="radio" id="art-3" name="art" value="3">3</label>
+                            <label><input type="radio" id="art-4" name="art" value="4">4</label>
+                            <label><input type="radio" id="art-5" name="art" value="5">5</label>
+                        </div>
+                        <div class="rating-labels">
+                            <span>It's Bad</span>
+                            <span>It's Good</span>
+                        </div>
+                    </fieldset>
+                </section>
+                <label><input type="hidden" id="timestamp" name="timestamp"></label>
+                <button type="submit">Submit Survey</button>
+            </form>
+        </section>
+
     </main>
     <footer>
         <div class="social">

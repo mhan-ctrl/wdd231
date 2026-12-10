@@ -41,7 +41,7 @@ body {
 
 /* Header */
 header {
-    background-color: var(--cosmic-violet);
+    background-color: var(--nebula);
     border: 2px solid rgba(0, 0, 0, 0.5);
     display: flex;
     padding: 5px 0 5px 10px;
@@ -195,11 +195,84 @@ h1 {
     font-weight: 400;
     font-style: normal;
     font-size: 2rem;
+    text-align: center;
+}
+
+/* Survey */
+form {
+    margin: 5px;
+}
+.survey-section {
+    font-size: 1.5rem;
+}
+
+.survey-contact {
+    background-color: var(--deep-space);
+    margin: 5px 0px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.survey-contact label {
+    margin: 5px;
+}
+
+.survey-feeling {
+    background-color: var(--deep-space);
+    margin: 5px 0px;
+    padding: 10px;
+}
+
+.survey-feeling fieldset {
+    margin: 5px;
+}
+
+.rating-options {
+    display: grid;;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.4rem;
+    margin: 1rem 0;
+}
+
+.rating-options label {
+    display: flex;
+    justify-content: center;
+}
+
+.rating-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+}
+
+fieldset span, legend, fieldset label {
+    color: var(--amber-star);
+}
+
+form button[type="submit"] {
+    display: block;
+    background-color: var(--deep-space);
+    border-style: none;
+    padding: 10px;
+    border-radius: 10px;
+    width: 85%;
+    margin: 1rem auto;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: var(--nebula);
+    color: var(--amber-star);
+}
+input {
+    background-color: var(--white-star);
+    color: var(--deep-space);
 }
 
 /* Footer */
 footer {
-    background-color: var(--cosmic-violet);
+    background-color: var(--nebula);
     padding: 1rem 10px;
     text-align: center;
 }

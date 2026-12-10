@@ -25,6 +25,10 @@
         grid-template-columns: 24px auto;
     }
 
+    form {
+        width: 100%;
+    }
+
     .hamburger {
         display: none;
     }
@@ -51,5 +55,8 @@
     }
     .star-two {
         transform: translateY(50px);
+    }
+    .survey {
+        grid-column: 1/3;
     }
 }
